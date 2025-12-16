@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CHUBB\\DOTNET\\StudentManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E097326B-CC4A-718B-FA52-46C6C54BBDB8}|StudentManagement\\StudentManagement.csproj|d:\\chubb\\dotnet\\studentmanagement\\studentmanagement\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E097326B-CC4A-718B-FA52-46C6C54BBDB8}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E097326B-CC4A-718B-FA52-46C6C54BBDB8}|StudentManagement\\StudentManagement.csproj|d:\\chubb\\dotnet\\studentmanagement\\studentmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E097326B-CC4A-718B-FA52-46C6C54BBDB8}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E097326B-CC4A-718B-FA52-46C6C54BBDB8}|StudentManagement\\StudentManagement.csproj|d:\\chubb\\dotnet\\studentmanagement\\studentmanagement\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E097326B-CC4A-718B-FA52-46C6C54BBDB8}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E097326B-CC4A-718B-FA52-46C6C54BBDB8}|StudentManagement\\StudentManagement.csproj|d:\\chubb\\dotnet\\studentmanagement\\studentmanagement\\migrations\\20251215122024_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E097326B-CC4A-718B-FA52-46C6C54BBDB8}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\migrations\\20251215122024_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E097326B-CC4A-718B-FA52-46C6C54BBDB8}|StudentManagement\\StudentManagement.csproj|d:\\chubb\\dotnet\\studentmanagement\\studentmanagement\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E097326B-CC4A-718B-FA52-46C6C54BBDB8}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E097326B-CC4A-718B-FA52-46C6C54BBDB8}|StudentManagement\\StudentManagement.csproj|d:\\chubb\\dotnet\\studentmanagement\\studentmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E097326B-CC4A-718B-FA52-46C6C54BBDB8}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E097326B-CC4A-718B-FA52-46C6C54BBDB8}|StudentManagement\\StudentManagement.csproj|d:\\chubb\\dotnet\\studentmanagement\\studentmanagement\\studentmanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E097326B-CC4A-718B-FA52-46C6C54BBDB8}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\studentmanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E097326B-CC4A-718B-FA52-46C6C54BBDB8}|StudentManagement\\StudentManagement.csproj|d:\\chubb\\dotnet\\studentmanagement\\studentmanagement\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E097326B-CC4A-718B-FA52-46C6C54BBDB8}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E097326B-CC4A-718B-FA52-46C6C54BBDB8}|StudentManagement\\StudentManagement.csproj|d:\\chubb\\dotnet\\studentmanagement\\studentmanagement\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E097326B-CC4A-718B-FA52-46C6C54BBDB8}|StudentManagement\\StudentManagement.csproj|solutionrelative:studentmanagement\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 354,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{f4e46f1e-cf83-40aa-b568-a627394bc994}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20251215122024_InitialCreate.cs",
+              "DocumentMoniker": "D:\\CHUBB\\DOTNET\\StudentManagement\\StudentManagement\\Migrations\\20251215122024_InitialCreate.cs",
+              "RelativeDocumentMoniker": "StudentManagement\\Migrations\\20251215122024_InitialCreate.cs",
+              "ToolTip": "D:\\CHUBB\\DOTNET\\StudentManagement\\StudentManagement\\Migrations\\20251215122024_InitialCreate.cs",
+              "RelativeToolTip": "StudentManagement\\Migrations\\20251215122024_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T12:43:19.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\CHUBB\\DOTNET\\StudentManagement\\StudentManagement\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "StudentManagement\\Controllers\\StudentController.cs",
+              "ToolTip": "D:\\CHUBB\\DOTNET\\StudentManagement\\StudentManagement\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "StudentManagement\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T12:06:28.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\CHUBB\\DOTNET\\StudentManagement\\StudentManagement\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "StudentManagement\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\CHUBB\\DOTNET\\StudentManagement\\StudentManagement\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "StudentManagement\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAwwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T12:05:57.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CHUBB\\DOTNET\\StudentManagement\\StudentManagement\\Program.cs",
+              "RelativeDocumentMoniker": "StudentManagement\\Program.cs",
+              "ToolTip": "D:\\CHUBB\\DOTNET\\StudentManagement\\StudentManagement\\Program.cs",
+              "RelativeToolTip": "StudentManagement\\Program.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T12:05:12.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\CHUBB\\DOTNET\\StudentManagement\\StudentManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "StudentManagement\\appsettings.json",
+              "ToolTip": "D:\\CHUBB\\DOTNET\\StudentManagement\\StudentManagement\\appsettings.json",
+              "RelativeToolTip": "StudentManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-15T09:27:33.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\CHUBB\\DOTNET\\StudentManagement\\StudentManagement\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "StudentManagement\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\CHUBB\\DOTNET\\StudentManagement\\StudentManagement\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "StudentManagement\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T14:55:00.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentManagement.csproj",
+              "DocumentMoniker": "D:\\CHUBB\\DOTNET\\StudentManagement\\StudentManagement\\StudentManagement.csproj",
+              "RelativeDocumentMoniker": "StudentManagement\\StudentManagement.csproj",
+              "ToolTip": "D:\\CHUBB\\DOTNET\\StudentManagement\\StudentManagement\\StudentManagement.csproj",
+              "RelativeToolTip": "StudentManagement\\StudentManagement.csproj",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-14T14:54:39.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\CHUBB\\DOTNET\\StudentManagement\\StudentManagement\\Models\\User.cs",
+              "RelativeDocumentMoniker": "StudentManagement\\Models\\User.cs",
+              "ToolTip": "D:\\CHUBB\\DOTNET\\StudentManagement\\StudentManagement\\Models\\User.cs",
+              "RelativeToolTip": "StudentManagement\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T14:54:29.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\CHUBB\\DOTNET\\StudentManagement\\StudentManagement\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "StudentManagement\\Models\\Student.cs",
+              "ToolTip": "D:\\CHUBB\\DOTNET\\StudentManagement\\StudentManagement\\Models\\Student.cs",
+              "RelativeToolTip": "StudentManagement\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T14:52:46.967Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 46,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
